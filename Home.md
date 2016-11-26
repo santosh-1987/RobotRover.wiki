@@ -17,5 +17,3 @@
 > --> #moveRobot("LMLMLMLMMRM") #  Moves the Robot based on Instruction Set (L => Left, R => Right, M=>> Move)
 
 > --> #robot.getPosition # Returns the Current Position of Robot
-
-
