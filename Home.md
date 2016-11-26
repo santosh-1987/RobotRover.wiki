@@ -1,4 +1,6 @@
-## Welcome to the RobotRover wiki## Instructions to Execute the Code : 
+## Welcome to the RobotRover wiki
+
+## Instructions to Execute the Code : 
 
 `robot = Robot.new(5,5)`
 
